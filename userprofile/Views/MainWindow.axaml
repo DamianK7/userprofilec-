@@ -21,7 +21,7 @@
         <conv:EnumToBoolConverter x:Key="EnumToBoolConverter"/>
     </Window.Resources>
     
-    
+    <ScrollViewer>
     <StackPanel Margin="20" Spacing="10">
         <TextBlock Text="Enter your name" FontSize="20"
                    Background="Aqua" Foreground="DarkSlateGray"
@@ -95,13 +95,36 @@
         <TextBlock Text="Select your country:" FontWeight="Bold"/>
         
         <ComboBox ItemsSource="{Binding Countries, Mode=TwoWay}"
-                  SelectedItem=""
+                  SelectedItem="{Binding SelectedCountry}"
                   />
         
         <TextBlock Text="{Binding SelectedCountry, StringFormat=You selected {0} }"
                    Foreground="DarkSlateGray"
                    />
         
+        <Separator Margin="10"/>
+        <StackPanel Margin="10" Spacing="10" Orientation="Horizontal">
+            <TextBlock Text="Scooter accidents: " FontWeight="Bold"/>
+            <TextBlock Text="(Max 10 accidents allowed!)"/>
+            <Button
+                Content="Add accident"
+                HorizontalAlignment="Center"
+                VerticalAlignment="Center"
+                Width="150" Height="35"
+                Background="Tomato" Foreground="Wheat"
+                CornerRadius="10"
+                Command="{Binding AddAccidentCommand}"
+                />
+        </StackPanel>
+        <TextBlock Text="{Binding ScooterAccidents}" FontSize="18" VerticalAlignment="Center"/>
+        
+        <Button Content="Show Summary" Command="{Binding ShowSummaryCommand}"
+                Width="150" Height="35" Background="DarkCyan" Foreground="Wheat"
+                HorizontalContentAlignment="Center"
+                VerticalContentAlignment="Center"
+                Padding="10" CornerRadius="10"
+        />
+        
     </StackPanel>
-
+    </ScrollViewer>
 </Window>

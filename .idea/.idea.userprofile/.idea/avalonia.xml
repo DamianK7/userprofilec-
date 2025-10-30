@@ -3,7 +3,9 @@
   <component name="AvaloniaProject">
     <option name="projectPerEditor">
       <map>
+        <entry key="userprofile/App.axaml" value="userprofile/userprofile.csproj" />
         <entry key="userprofile/Views/MainWindow.axaml" value="userprofile/userprofile.csproj" />
+        <entry key="userprofile/Views/SummaryWindow.axaml" value="userprofile/userprofile.csproj" />
       </map>
     </option>
   </component>

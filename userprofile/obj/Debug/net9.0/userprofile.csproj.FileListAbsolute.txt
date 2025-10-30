@@ -79,3 +79,4 @@
 /home/damian/RiderProjects/userprofile/userprofile/obj/Debug/net9.0/userprofile.pdb
 /home/damian/RiderProjects/userprofile/userprofile/obj/Debug/net9.0/userprofile.genruntimeconfig.cache
 /home/damian/RiderProjects/userprofile/userprofile/obj/Debug/net9.0/ref/userprofile.dll
+/home/damian/RiderProjects/userprofile/userprofile/obj/Debug/net9.0/userprofile.sourcelink.json
